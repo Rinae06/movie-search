@@ -10,7 +10,7 @@ import org.springframework.web.client.RestClient;
 @Controller
 public class MovieController {
 
-    private final String API_KEY = "e685cd65";
+    private final String API_KEY = "YOUR_API_KEY_HERE";
 
     @GetMapping("/")
     public String home() {
